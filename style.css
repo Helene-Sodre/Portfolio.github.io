@@ -1,0 +1,485 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Josefin Sans", system-ui;
+}
+
+body {
+    background: linear-gradient(90deg, #cfc2d1, #b336c6, #cfc2d1);
+    width: 100%;
+    height: 100vh;
+    text-align: center;
+    display: left;
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    place-items: center;
+    margin: auto;
+}
+
+nav,
+h1,
+h2 {
+    color: rgb(4, 4, 4);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 2em;
+
+}
+
+form,
+button {
+    color: rgb(234, 12, 12);
+    border-radius: 30em;
+    padding: 10px;
+    margin: auto;
+    font-size: large;
+}
+
+form,
+button:hover {
+    color: black;
+}
+
+.accueil {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Hamburger Menu Styles */
+.menu-check {
+    display: none;
+}
+
+.menu-icon {
+    display: block;
+    cursor: pointer;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 30px;
+    height: 25px;
+    z-index: 1000;
+}
+
+.burger-a,
+.burger-p,
+.burger-c {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: rgb(4, 4, 4);
+    margin: 5px 0;
+}
+
+.menu-options {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 250px;
+    height: 100vh;
+    background-color: rgba(207, 194, 209, 0.95);
+    padding-top: 80px;
+}
+
+.menu-options ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-options ul li {
+    padding: 15px 20px;
+    border-bottom: 1px solid rgba(4, 4, 4, 0.1);
+}
+
+.menu-options ul li a {
+    text-decoration: none;
+    color: rgb(4, 4, 4);
+    font-size: 1em;
+    display: block;
+}
+
+.menu-options ul li a:hover {
+    background-color: rgba(40, 7, 7, 0.1);
+    color: rgb(234, 12, 12);
+    border-radius: 20px;
+}
+
+.menu-check:checked~.menu-options {
+    right: 0;
+}
+
+.menu-check:checked~.menu-icon .burger-a {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.menu-check:checked~.menu-icon .burger-p {
+    opacity: 0;
+}
+
+.menu-check:checked~.menu-icon .burger-c {
+    transform: rotate(-45deg) translate(7px, -6px);
+}
+
+li .fa-solid {
+    margin-right: 20px;
+    position: relative;
+    font-size: 0.6em;
+}
+
+/* a propo,img et paragraphe Styles */
+.container {
+    text-align: justify;
+    padding: 20px;
+    margin: auto;
+    font-size: 0.9em;
+}
+
+.container span {
+    color: rgb(118, 24, 112);
+    font-style: italic;
+    font-style: oblique;
+    /*changement de la police*/
+}
+
+img {
+    width: 350px;
+    padding: 20px;
+    float: left;
+    height: 450px;
+}
+
+.photo-profil {
+    border-radius: 40px;
+}
+
+.image {
+    background-color: rgb(166, 171, 173);
+    width: 100%;
+    height: 100vh;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.9em;
+}
+
+/*competence*/
+
+.h6 {
+    font-weight: bold;
+    color: #6b1678;
+    font-size: 1.5em;
+}
+
+.skill {
+    margin-bottom: 20px;
+}
+
+.skill-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+.skill-pourcent {
+    color: #25128d;
+}
+
+.skill-bar {
+    height: 10px;
+    background-color: #f5f5f7;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.skill-fill {
+    height: 100%;
+    width: var(--bar-with);
+    background: blueviolet;
+    border-radius: 999px;
+    animation: fillBar;
+}
+
+/* Projet Styles */
+
+.projets_container {
+    background-image: url(./image/IMG_3020.JPG);
+    background-position: center;
+    background-size: cover;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid rgb(167, 111, 167);
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1em;
+}
+
+.projet_img {
+    border: solid rgb(2, 17, 30) 2px;
+    width: 40%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.projet_img img {
+    width: 100%;
+    height: 260px;
+    border: solid;
+    color: #000404;
+    padding: 15px;
+}
+
+.title {
+    color: #ca1616;
+}
+
+.projet_img .img_1 {
+    width: 100%;
+    height: 1000%;
+    justify-content: center;
+    padding-right: 10px;
+    padding-left: 10px;
+    padding: 20px;
+    padding-top: ;
+    margin: auto;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    background-color: rgba(187, 135, 195, 0.95);
+}
+
+.p_audio {
+    color: #1a083d;
+    font-weight: bold;
+}
+
+.p_audio span {
+    color: #b01111;
+}
+
+.projet_img .img_2 {
+    width: 100%;
+    height: 1000%;
+    justify-content: center;
+    padding-right: 10px;
+    padding-left: 10px;
+    padding: 20px;
+    margin: auto;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    background-color: rgba(187, 135, 195, 0.95);
+}
+
+.p_form {
+    color: #1a083d;
+    font-weight: bolder;
+}
+
+strong {
+    color: #b01111;
+    font-style: italic;
+}
+
+.projet_img .img_1 :hover {
+    background-color: rgb(102, 183, 178);
+    transform: rotate(45deg) translate(10px, -10px);
+}
+
+.projet_img .img_2 :hover {
+    background-color: rgb(102, 183, 178);
+    transform: rotate(45deg) translate(10px, -10px);
+}
+
+
+/*parcours style*/
+
+.parcours {
+    background: linear-gradient(30deg, #c15b17, #b9624f, #741f09);
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    margin: 0 auto;
+    padding: 10px;
+    font-family: sans-serif;
+}
+.mn_prc{
+    color: #300808;
+    font-weight: bold;
+    font-size: 2.5em;
+}
+
+/*ligne vertical centrale via ::after*/
+.parcours::after {
+    content: "";
+    position: absolute;
+    width: 6px;
+    background-color: #000404;
+    border-radius: 6px;
+    top: 60px;
+    bottom: 100px;
+    left: 50%;
+    margin-left: -3px;
+}
+
+.checkpoint {
+    padding: 20px 40;
+    position: relative;
+    width: 50%;
+    background-color: white;
+    border-radius: 6px;
+}
+
+/*les ponts de la timeline via ::after*/
+.checkpoint::after {
+    content: "";
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: white;
+    border: 4px solid green;
+    right: -17px;
+    top: 15px;
+    z-index: 1;
+
+}
+
+.checkpoint h3 {
+    margin: o;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.date {
+    display: block;
+    font-weight: bold;
+    color: green;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+}
+
+.checkpoint p {
+    color: #631a1a;
+    margin: 5px;
+}
+
+.left {
+    left: 0;
+}
+
+.right {
+    left: 50%;
+}
+
+.right::after {
+    left: -15px;
+}
+
+.left::before {
+    content: "";
+    height: 0;
+    width: 0;
+    position: absolute;
+    top: 22px;
+    z-index: 1;
+    right: 30px;
+    border: medium solid white;
+    border-width: 10px 0px 10px 10px;
+    border-color: transparent transparent transparent white;
+}
+
+/*contact style*/
+
+.contacts {
+    height: 100vh;
+    margin: auto;
+    background: linear-gradient(50deg, red, rgb(206, 206, 49));
+}
+.contacts em{
+    color: rgb(28, 28, 3);
+    font-size: 2.5em;
+}
+.contacts legend{
+    background-color: #000404;
+    color: white;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.contacts label{
+    font-weight: bolder;
+}
+
+.fieldset {
+    width: 30%;
+    height: 400px;
+    padding-left: 10px;
+    margin-left: 500px;
+    margin-right: 12px;
+}
+
+input[type="text"] {
+    border-color: green;
+    border-collapse: ;
+}
+
+input[type="email"] {
+    border-color: green;
+}
+.cnt{
+    
+    font-size: 2.5em;
+}
+.contacts ul :hover{
+color: #e6e6e6;
+}
+
+/*footer style*/
+.footer {
+    margin-top: px;
+    padding-top: 12px;
+    width: 1490px;
+    background-color: #796565;
+    
+}
+
+.footer ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 10px;
+    margin: 10px;
+}
+
+.footer li {
+    margin: 0 50px;
+}
+
+.footer i {
+    font-size: 2em;
+    justify-content: space-between;
+}
+
+.footer li :hover {
+    color: white;
+}
+.a{
+    font-weight: bold;
+    color: #db0b0b;
+    border-radius: 2px;
+}
+.a :hover{
+    color: wheat;
+}

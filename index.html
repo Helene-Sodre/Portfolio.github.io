@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <section id="accueil" class="accueil">
+            <nav class="nom">
+                <input class="menu-check" type="checkbox" name="menu-check" value="" id="menu-toggle">
+                <label for="menu-toggle" class="menu-icon">
+                    <span class="burger-a"></span>
+                    <span class="burger-p"></span>
+                    <span class="burger-c"></span>
+                    <span class="burger-propo"></span>
+                </label>
+                <div class="menu-options">
+                    <ul>
+                        <li><a href="#accueil"><i class="fa-solid fa-house"></i>Accueil</a></li>
+                        <li><a href="#projets"><i class="fa-solid fa-suitcase"></i>Projets</a></li>
+                        <li><a href="#contact"><i class="fa-solid fa-user"></i>Contact</a></li>
+                        <li><a href="#propos"><i class="fa-solid fa-address-card"></i>A propos</a></li>
+                    </ul>
+                </div>
+                <h1>Hélène Antoinette DE CAMPOS</h1>
+                <h2>Etudiante en licence 1 informatique</h2>
+                <p>Je suis passionnée par le développement web et les technologies de l'information.</p>
+                <form action="#boutton">
+                    <a href="#projets"><button type="submit">Voir mes projets</button></a>
+                </form>
+            </nav>
+        </section>
+    </header>
+
+    <main>
+        <section id="propos" class="image">
+            <nav>
+                <div>
+                    <img src="./image/image.png" alt="Ma photo de profil" class="photo-profil">
+                    <p class="container">Moi c'est <span>Hélène Antoinette DE CAMPOS</span>, agée de 19 ans, de nationalité
+                        sénégalaise.
+                        <br>
+                        Je suis motivée, curieuse et passionnée par le développement web et les technologies de
+                        l'information. <br>
+                        Je suis actuellement étudiante en licence 1 informatique à l'université d'Etude Supérieure
+                        Technique
+                        et Management (ESTM) à Dakar. <br>
+                        Je suis à la recherche d'un stage de fin d'année pour mettre en pratique mes compétences et
+                        acquérir de l'expérience dans le domaine du développement web. <br>
+                        Je suis convaincue que ce stage me permettra de développer mes compétences techniques et
+                        professionnelles, ainsi que de contribuer à des projets intéressants.
+                    </p>
+                </div>
+                <h6 class="h6"><strong>Mes compétences</strong></h6>
+                <div class="skill">
+                    <div class="skill-header">
+                        <span>HTML</span><span class="skill-pourcent">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--bar-with:80%;"></div>
+                        
+                    </div><br>
+
+                    <div class="skill">
+                        <div class="skill-header">
+                            <span>CSS</span><span class="skill-pourcent">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" style="--bar-with:70%;"></div>
+                        </div><br>
+
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>JavaScript</span><span class="skill-pourcent">10%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--bar-with:10%;"></div>
+                            </div><br>
+
+                            <div class="skill">
+                                <div class="skill-header">
+                                    <span>Python</span><span class="skill-pourcent">5%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" style="--bar-with:5%;"></div>
+                                </div>
+                            </div>
+                        </div>
+            </nav>
+        </section>
+
+
+        <div class="prjet_div">
+            <h2 class="projets"><a href="">Projets</a></h2>
+            <p>Voici quelques-uns des projets sur lesquels j'ai travaillé :</p>
+        </div>
+        <section id="projets" class="projets_container">
+            <div class="projet_img">
+                <div class="img_1"><img src="./image/img-1.png" alt="Projet 1"></div>
+                <h2 class="title">Lecteur de musique</h2>
+                <p class="p_audio">
+                sur ce projet j'ai créé un lecteur musique, <br>
+                avec la balise paire <span><em>"audio"</em></span> j'ai pu inserer un audio.
+                </p>
+            </div>
+            <div class="projet_img">
+                <div class="img_2"><img src="./image/img-2.png" alt="Projet 2"></div>
+                <h2 class="title">Le site de vente</h2>
+                <p class="p_form">J'ai créé des champs avec la balise <strong>form</strong><br>
+                    Et des liens qui mènent a mes différents parties de mes pages.
+                </p>
+            </div>
+            
+        </section>
+
+
+
+        <section class="parcours">
+            <h5 class="mn_prc">Mon parcours</h5><br><br><br><br>
+            <div class="checkpoint_">
+                <div class="checkpoint right">
+                    <span class="date">2022</span>
+                    <h3>BFEM</h3>
+                    <p>Option du lycée avec mention. Fin du cycle primaire</p>
+                </div><br><br>
+            <div class="checkpoint_">
+                <div class="checkpoint left">
+                    <span class="date">2025</span>
+                    <h3>Baccalaureat</h3>
+                    <p>Option du bac avec mention. Fin du cycle secondaire</p>
+                </div><br><br>
+            </div>
+            <div class="checkpoint_">
+                <div class="checkpoint right">
+                    <span class="date"> Novembre 2025</span>
+                    <h3>Inscription Université</h3>
+                    <p>Admission en Faculté informatique</p>
+                </div><br><br>
+            </div>
+            <div class="checkpoint_">
+                <div class="checkpoint left">
+                    <span class="date">2025-2026</span>
+                    <h3>Licence 1 (en cours)</h3>
+                    <p>Apprentissage informatique</p>
+                </div><br><br>
+            </div>
+        </section>
+
+
+        <section id="contact" class="contacts">
+            <a href="#contact">contact</a>
+            <em>Formulaire</em><br><br>
+            <form action="">
+                <fieldset class="fieldset">
+                    <legend>Mes Contacts</legend><br>
+                    <label for="Prenom">Prenom</label><br>
+                    <input type="text" name="Prenom" id="Prenom"><br>
+                    <label for="Nom">Nom</label><br>
+                    <input type="text" name="Non" id="Non"><br>
+                    <label for="email">Email</label><br>
+                    <input type="email" name="email" id="email"><br><br>
+                    <label for="sujet"><span>Votre sujet svp</span></label><br>
+                    <select name="sujet" id="sujet"><br>
+                        <option value="Rensignenemt">Renseignenemt</option>
+                        <option value="Demende de prestation">Demande d'emploi</option>
+                        <option value="Formation">Autre</option>
+                    </select><br><br><br><br>
+                    <p class="message">Ecriver moi un message ici <br>
+                        <i class="fa-solid fa-hand-point-down"></i></p>
+                    <textarea name="Message" id="Message"></textarea><br><br>
+                    <input type="submit" value="Envoyer">
+                </fieldset>
+            </form>
+            <div class="contact">
+                <h4 class="cnt">Pour me contacter</h4>
+                <div>
+                    <ul>
+                        <a href="https://www.instagram.com/helen.e29">
+                            <li><i class="fa-brands fa-square-instagram"></i>Instagram</li>
+                        </a><br>
+                        <a href="https://www.tiktok.com/@hlnekassi">
+                            <li><i class="fa-brands fa-tiktok"></i>Tiktok</li>
+                        </a><br>
+                        <a href="https://www.snapchat.com/@hlndecampos">
+                            <li><i class="fa-brands fa-square-snapchat"></i>snapchat</li>
+                        </a><br>
+                        <a href="https://www.linkedin.com/in/heleneantoinettedecampos">
+                            <li><i class="fa-brands fa-square-whatsapp"></i>linkedIn</li>
+                        </a><br>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer>
+        <div class="footer">
+            <ul>
+                <a href="https://www.instagram.com/helen.e29">
+                    <li><i class="fa-brands fa-square-instagram"></i></li>
+                </a><br>
+                <a href="https://www.tiktok.com/@hlnekassi">
+                    <li><i class="fa-brands fa-tiktok"></i></li>
+                </a><br>
+                <a href="https://www.snapchat.com/@hlndecampos">
+                    <li><i class="fa-brands fa-square-snapchat"></i></li>
+                </a><br>
+                <a href="https://www.linkedin.com/in/heleneantoinettedecampos">
+                    <li><i class="fa-brands fa-linkedin"></i></li>
+                </a><br>
+            </ul>
+           <a href="#accueil" class="a">Retour-en-haut</a> <h5>&copy; DE CAMPOS-2026</h5>
+        </div>
+    </footer>
+</body>
+
+</html>
